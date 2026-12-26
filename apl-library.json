@@ -1,20 +1,21 @@
 {
- "name": "plantuml",
- "package": "plantuml",
- "version": "1.0.0",
- "title": "مكتبة plantuml للغة APL",
- "description": "رسم مخططات UML نصيًا بأسماء عربية: المعالجة والروابط والملفات.",
- "entry": "plantuml_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "plantuml"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "plantuml"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-plantuml"
+  "name": "plantuml",
+  "package": "plantuml",
+  "version": "1.0.0",
+  "title": "مكتبة plantuml للغة APL",
+  "description": "رسم مخططات UML نصيًا بأسماء عربية: المعالجة والروابط والملفات.",
+  "entry": "plantuml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "plantuml",
+    "six"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "plantuml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-plantuml"
 }
